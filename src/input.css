@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+/* Self-hosted fonts (DM Sans, JetBrains Mono, Space Grotesk — OFL-1.1) */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(./fonts/dm-sans-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(./fonts/dm-sans-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(./fonts/jetbrains-mono-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(./fonts/jetbrains-mono-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url(./fonts/space-grotesk-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url(./fonts/space-grotesk-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --color-oled: #000000;
+  --color-surface-lowest: #05070A;
+  --color-surface-low: #0B1016;
+  --color-surface: #111821;
+  --color-surface-high: #17212D;
+  --color-surface-highest: #1E2A38;
+
+  --color-primary: #00E5FF;
+  --color-on-primary: #001F26;
+  --color-primary-container: #003844;
+  --color-on-primary-container: #A2F2FF;
+
+  --color-secondary: #5EEAD4;
+  --color-on-secondary: #042F2E;
+  --color-secondary-container: #0F3D3C;
+  --color-on-secondary-container: #CCFBF1;
+
+  --color-tertiary: #7C9EFF;
+  --color-on-tertiary: #0C1D4A;
+  --color-tertiary-container: #1A2F66;
+  --color-on-tertiary-container: #DCE6FF;
+
+  --color-text-primary: #F1F5F9;
+  --color-text-secondary: #94A3B8;
+  --color-outline: #334155;
+  --color-outline-hairline: #1E293B;
+
+  --color-error: #FF6B6B;
+  --color-warning: #FFB74D;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #000000;
+    color: #F1F5F9;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #000000;
+    color: #F1F5F9;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    background-color: #003844;
+    color: #A2F2FF;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #00E5FF;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.mt-cyan-underline {
+  color: #FFFFFF;
+  text-decoration: underline;
+  text-decoration-color: #00E5FF;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+.mt-tactile-primary {
+  border: 2px solid #00E5FF;
+  box-shadow: 0 4px 0 #003844;
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 150ms ease;
+}
+
+.mt-tactile-primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #003844;
+}
+
+.mt-tactile-surface {
+  border: 2px solid #1E293B;
+  box-shadow: 0 4px 0 #05070A;
+  transition: transform 120ms ease, box-shadow 120ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+.mt-tactile-surface:hover {
+  border-color: #334155;
+}
+
+.mt-tactile-surface:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #05070A;
+}
+
+.mt-dark-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 229, 255, 0.35) #05070A;
+}
+
+.mt-dark-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.mt-dark-scroll::-webkit-scrollbar-track {
+  background: #05070A;
+  border-radius: 9999px;
+}
+
+.mt-dark-scroll::-webkit-scrollbar-thumb {
+  background: rgba(0, 229, 255, 0.35);
+  border-radius: 9999px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(4px);
+}

@@ -1,0 +1,15 @@
+{
+  "name": "furkan00487.github.io",
+  "version": "1.0.0",
+  "description": "Modern Termux official site, releases, and developer profile",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./src/input.css -o ./assets/styles.min.css --minify",
+    "watch:css": "npx @tailwindcss/cli -i ./src/input.css -o ./assets/styles.min.css --watch"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
