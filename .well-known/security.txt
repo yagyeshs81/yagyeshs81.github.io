@@ -1,6 +1,0 @@
-Contact: https://github.com/Furkan00487/modern-termux-advanced/security
-Contact: https://github.com/Furkan00487/modern-termux-tv/security
-Contact: https://github.com/Furkan00487/Furkan00487.github.io/security
-Expires: 2027-12-12T00:00:00Z
-Preferred-Languages: tr, en
-Canonical: https://furkan00487.github.io/.well-known/security.txt
