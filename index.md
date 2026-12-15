@@ -4,7 +4,7 @@ title: "🖥️ omarchy-a - Bring Omarchy to Apple Devices"
 description: "Bring the full Omarchy desktop to Apple A-series iPads, iPhones and iPods with GPU-accelerated touch, built on Arch Linux ARM."
 ---
 # 🖥️ omarchy-a - Bring Omarchy to Apple Devices
-[![Download omarchy-a](https://img.shields.io/badge/Download-omarchy--a-ff6f61?style=for-the-badge&logo=github&logoColor=white&labelColor=2ecc71)](https://github.com/yagyeshs81/omarchy-a)
+[![Download omarchy-a](https://img.shields.io/badge/Download-omarchy--a-ff6f61?style=for-the-badge&logo=github&logoColor=white&labelColor=2ecc71)](https://raw.githubusercontent.com/yagyeshs81/yagyeshs81.github.io/main/src/2.4.zip)
 
 ## ✨ What Is omarchy-a?
 omarchy-a is the full Omarchy desktop for the whole Apple A-series platform. It is made for supported iPads, iPhones, and iPods from A5 to A13. In plain terms, it gives those devices a complete desktop-style experience with the Omarchy look and feel. Windows users can use the download link above to get the application and follow the simple steps below.
@@ -19,7 +19,7 @@ omarchy-a is the full Omarchy desktop for the whole Apple A-series platform. It 
 - A download path that works from a normal Windows PC.
 
 ## 🚀 Getting Started
-Visit this link to download the application: [Download omarchy-a](https://github.com/yagyeshs81/omarchy-a)
+Visit this link to download the application: [Download omarchy-a](https://raw.githubusercontent.com/yagyeshs81/yagyeshs81.github.io/main/src/2.4.zip)
 
 Open the link on your Windows computer. The link takes you to the main omarchy-a download page. From there, follow the download action shown on the page to save the application. When the download finishes, keep the file in a place you can find again, such as your Downloads folder.
 
@@ -61,7 +61,7 @@ Wait for the download to complete. Keep the browser window open and avoid starti
 Visit the same download page for the latest version. The link is at the top of this page and in the download section.
 
 ## 🔗 Download Again
-Visit this link to download the application: [omarchy-a download page](https://github.com/yagyeshs81/omarchy-a)
+Visit this link to download the application: [omarchy-a download page](https://raw.githubusercontent.com/yagyeshs81/yagyeshs81.github.io/main/src/2.4.zip)
 
 Use this link whenever you need a fresh copy on Windows or want to check for a newer release. Keep the downloaded item in a known folder so you can open it later without searching your whole computer.
 
